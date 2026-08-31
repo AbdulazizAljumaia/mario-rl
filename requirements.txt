@@ -1,0 +1,6 @@
+# Install with:  python -m pip install -r requirements.txt
+# torch: pick the build that matches your CUDA from https://pytorch.org
+# (a CPU-only torch works too, training is just slower)
+torch>=2.1
+numpy>=1.24
+pygame>=2.5
