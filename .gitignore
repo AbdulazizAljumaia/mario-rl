@@ -35,3 +35,6 @@ $RECYCLE.BIN/
 github-brief.txt
 
 # Trained artifacts under runs/mario/ are intentionally versioned.
+
+# build outputs / large artifacts
+*.pt
